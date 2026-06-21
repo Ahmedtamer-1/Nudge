@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nudge — Stop forgetting to be an adult.</title>
+  <meta name="description" content="Nudge is your friendly AI life admin assistant that proactively reminds you about the important adult stuff you always forget: passport renewals, dentist bookings, and expiring trials.">
+  <!-- Google Fonts: Instrument Serif (headlines) & Plus Jakarta Sans (body, UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css?v=3">
+</head>
+<body>
+
+  <!-- Main responsive container -->
+  <div class="app-container">
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">nudge<span class="logo-dot">.</span></a>
+        <a href="#pricing" class="btn-nav">Get the app</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="section-container hero-container">
+          <div class="hero-text-content">
+            <div class="eyebrow-pill">✨ Your life admin, sorted</div>
+            <h1 class="hero-headline">
+              Stop forgetting to be an <span class="accent-italic">adult</span>.
+            </h1>
+            <p class="hero-subtext">
+              The friendly AI assistant that remembers renewals, bookings, and deadlines before they cost you.
+            </p>
+            <div class="hero-ctas">
+              <a href="#pricing" class="btn-primary">Get Nudge Free</a>
+              <a href="#how-it-works" class="btn-ghost">How it works</a>
+            </div>
+          </div>
+
+          <!-- Phone Mockup -->
+          <div class="phone-mockup">
+            <div class="phone-bezel">
+              <!-- Physical Side Buttons -->
+              <div class="phone-button button-silent"></div>
+              <div class="phone-button button-volume-up"></div>
+              <div class="phone-button button-volume-down"></div>
+              <div class="phone-button button-power"></div>
+              
+              <!-- Dynamic Island -->
+              <div class="phone-dynamic-island">
+                <div class="dynamic-island-camera"></div>
+              </div>
+              
+              <!-- Screen Content -->
+              <div class="phone-screen">
+                <div class="phone-status-bar">
+                  <span class="phone-time">9:41</span>
+                  <div class="phone-icons">
+                    <span class="icon-signal">📶</span>
+                    <span class="icon-wifi">📶</span>
+                    <span class="icon-battery">🔋</span>
+                  </div>
+                </div>
+                <div class="phone-content">
+                  <div class="phone-header">
+                    <span class="phone-logo">nudge.</span>
+                    <span class="phone-header-pill">Sunday Digest</span>
+                  </div>
+                  <p class="phone-intro">Hey Sarah, here is your life admin check-in for the coming weeks.</p>
+                  
+                  <!-- Nudge Card 1 -->
+                  <div class="nudge-card border-accent">
+                    <div class="nudge-card-header">
+                      <span class="nudge-emoji">✈️</span>
+                      <div class="nudge-meta">
+                        <span class="nudge-title">Passport Renewal</span>
+                        <span class="nudge-due text-alert">Due in 9 months</span>
+                      </div>
+                    </div>
+                    <p class="nudge-desc">Standard processing is currently 6–10 weeks. Renew now to beat the summer travel rush.</p>
+                    <div class="nudge-card-action">Start renewal application</div>
+                  </div>
+
+                  <!-- Nudge Card 2 -->
+                  <div class="nudge-card border-warning">
+                    <div class="nudge-card-header">
+                      <span class="nudge-emoji">💸</span>
+                      <div class="nudge-meta">
+                        <span class="nudge-title">Streaming Free Trial</span>
+                        <span class="nudge-due text-warning">Ends Tuesday</span>
+                      </div>
+                    </div>
+                    <p class="nudge-desc">Your 30-day trial auto-renews for £10.99/mo. Cancel now if you aren't using it.</p>
+                    <div class="nudge-card-action">Cancel trial</div>
+                  </div>
+
+                  <!-- Nudge Card 3 -->
+                  <div class="nudge-card border-info">
+                    <div class="nudge-card-header">
+                      <span class="nudge-emoji">🦷</span>
+                      <div class="nudge-meta">
+                        <span class="nudge-title">Dentist Appointment</span>
+                        <span class="nudge-due text-info">18 months since last visit</span>
+                      </div>
+                    </div>
+                    <p class="nudge-desc">Dr. Patel has openings this Thursday. Let's get you booked in for a checkup.</p>
+                    <div class="nudge-card-action">Find a slot</div>
+                  </div>
+                </div>
+                
+                <!-- Home Indicator Bar -->
+                <div class="phone-home-indicator"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Bar Section -->
+      <section class="trust-bar">
+        <div class="section-container trust-container">
+          <div class="stat-item">
+            <span class="stat-val">12k+</span>
+            <span class="stat-label">Active nudgers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-val">£2.1M</span>
+            <span class="stat-label">Late fees saved</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-val">4.9★</span>
+            <span class="stat-label">App Store rating</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problems Section -->
+      <section class="problems-section">
+        <div class="section-container">
+          <div class="section-eyebrow">Sound familiar?</div>
+          <h2 class="section-title">The high cost of forgetting.</h2>
+          <div class="problems-grid">
+            <div class="problem-card">
+              <div class="problem-icon">✈️</div>
+              <h3 class="problem-title">Expired at the gate</h3>
+              <p class="problem-desc">Bags packed, taxi paid, only to find your passport expired last month. Terminal panic is real.</p>
+            </div>
+            <div class="problem-card">
+              <div class="problem-icon">💸</div>
+              <h3 class="problem-title">The trial tax</h3>
+              <p class="problem-desc">"I'll cancel it before it renews." Fast forward to a £79.99 subscription fee for an app you forgot existed.</p>
+            </div>
+            <div class="problem-card">
+              <div class="problem-icon">🦷</div>
+              <h3 class="problem-title">Dental amnesia</h3>
+              <p class="problem-desc">"I really should book a checkup." Two years fly by in an instant, and then the toothache starts.</p>
+            </div>
+            <div class="problem-card">
+              <div class="problem-icon">🚗</div>
+              <h3 class="problem-title">Uninsured drift</h3>
+              <p class="problem-desc">Driving to work completely unaware your insurance expired yesterday. Hello £300 fine and points.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+          <div class="section-eyebrow color-sage-light">How Nudge works</div>
+          <h2 class="section-title text-white">Your admin on auto-pilot.</h2>
+          <div class="steps-list">
+            <div class="step-item">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h3 class="step-title">Tell Nudge about your life</h3>
+                <p class="step-desc">Forward a renewal email, snap a photo of a document, or just text Nudge: "Dentist checkup on Friday at 2."</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h3 class="step-title">It builds your admin calendar</h3>
+                <p class="step-desc">Nudge structures everything into a clean, unified dashboard, mapping out deadlines and renewal windows.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h3 class="step-title">Get nudged before things go wrong</h3>
+                <p class="step-desc">No loud alerts, just calm, timely messages days before. Complete with links to renew, cancel, or book instantly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features" id="features">
+        <div class="section-container">
+          <div class="section-eyebrow">Features</div>
+          <h2 class="section-title">Like a second brain.</h2>
+          <div class="features-grid">
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">📅</div>
+              <div class="feature-content">
+                <h3 class="feature-title">Sunday life digest</h3>
+                <p class="feature-desc">A weekly brief sent straight to your phone. Check off key tasks so you can relax for the week.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">🔒</div>
+              <div class="feature-content">
+                <h3 class="feature-title">Document vault</h3>
+                <p class="feature-desc">Keep secure backups of your driver's license, passport, and policies. Available exactly when you need them.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">💬</div>
+              <div class="feature-content">
+                <h3 class="feature-title">Just tell it</h3>
+                <p class="feature-desc">No tedious forms. Talk to Nudge like a friend. Our natural text interface does the heavy lifting.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">🔔</div>
+              <div class="feature-content">
+                <h3 class="feature-title">Smart alerts</h3>
+                <p class="feature-desc">Proactive alerts scaled to the priority. Expired insurance gets an early heads up; trials get a timely cancellation nudge.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="testimonials" id="testimonials">
+        <div class="section-container">
+          <div class="section-eyebrow">Testimonials</div>
+          <h2 class="section-title">Loved by busy adults.</h2>
+          <div class="testimonials-list">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"I literally saved £120 in my first week because Nudge reminded me to cancel a trial I completely forgot about. It's already paid for itself."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AR</div>
+                <div class="author-info">
+                  <span class="author-name">Alex R.</span>
+                  <span class="author-role">Product Designer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"Getting my passport renewed was always a last-minute panic. Nudge prompted me 9 months early, and the whole process was done stress-free."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">MP</div>
+                <div class="author-info">
+                  <span class="author-name">Maya P.</span>
+                  <span class="author-role">Freelance Writer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"As a self-employed person, missing tax deadlines is a constant source of anxiety. Nudge keeps my key dates in check and gives me total peace of mind."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">TJ</div>
+                <div class="author-info">
+                  <span class="author-name">Tom J.</span>
+                  <span class="author-role">Photographer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section class="pricing" id="pricing">
+        <div class="section-container">
+          <div class="section-eyebrow">Pricing</div>
+          <h2 class="section-title">Simple, transparent pricing.</h2>
+          <div class="pricing-stack">
+            <!-- Free Plan Card -->
+            <div class="pricing-card free-card">
+              <h3 class="pricing-plan-name">Free</h3>
+              <div class="pricing-price">£0<span class="price-period">/forever</span></div>
+              <p class="pricing-plan-desc">For anyone looking to cover the absolute essentials.</p>
+              <ul class="pricing-features">
+                <li>✨ Up to 10 active reminders</li>
+                <li>📅 Weekly Sunday digest</li>
+                <li>💬 Basic text chat interface</li>
+              </ul>
+              <a href="#final-cta" class="btn-secondary-card btn-scroll">Get Started</a>
+            </div>
+
+            <!-- Pro Plan Card -->
+            <div class="pricing-card pro-card">
+              <div class="popular-tag">MOST POPULAR</div>
+              <h3 class="pricing-plan-name">Pro</h3>
+              <div class="pricing-price">£6<span class="price-period">/month</span></div>
+              <p class="pricing-plan-desc">For busy professionals who want full admin automation.</p>
+              <ul class="pricing-features">
+                <li>✨ Unlimited active reminders</li>
+                <li>📅 Premium Sunday digest</li>
+                <li>🔒 Secure Document vault</li>
+                <li>👨‍👩‍👧 Family sharing (up to 4 members)</li>
+                <li>💬 Priority text & email input</li>
+              </ul>
+              <a href="#final-cta" class="btn-accent-card btn-scroll">Upgrade to Pro</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="final-cta" id="final-cta">
+        <div class="section-container">
+          <h2 class="final-cta-headline">Your future self will thank you.</h2>
+          <p class="final-cta-subtext">Download Nudge today and get your life admin sorted once and for all.</p>
+          
+          <!-- Stacked centered App Store and Google Play badges -->
+          <div class="store-badges">
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <a href="#" class="logo">nudge<span class="logo-dot">.</span></a>
+        <span class="copyright">© 2026 Nudge. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <!-- Sticky Bottom Bar -->
+    <div class="sticky-bottom-bar" id="sticky-bar">
+      <div class="sticky-bar-content">
+        <div class="sticky-bar-text">Nudge is free to get started</div>
+        <div class="sticky-bar-badges">
+          <a href="#final-cta" class="btn-scroll">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+          </a>
+          <a href="#final-cta" class="btn-scroll">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "nudge-marketing-website",
+  "version": "1.0.0",
+  "description": "Mobile-first marketing website for Nudge.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "dependencies": {}
+}
